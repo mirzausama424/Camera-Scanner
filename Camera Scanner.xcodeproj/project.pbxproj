@@ -1,0 +1,592 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FAD833622E48D07700737E27 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833612E48D07700737E27 /* AppDelegate.swift */; };
+		FAD833642E48D07700737E27 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833632E48D07700737E27 /* SceneDelegate.swift */; };
+		FAD833662E48D07700737E27 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833652E48D07700737E27 /* ViewController.swift */; };
+		FAD833692E48D07700737E27 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAD833672E48D07700737E27 /* Main.storyboard */; };
+		FAD8336B2E48D07A00737E27 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAD8336A2E48D07A00737E27 /* Assets.xcassets */; };
+		FAD8336E2E48D07A00737E27 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAD8336C2E48D07A00737E27 /* LaunchScreen.storyboard */; };
+		FAD833792E48D07A00737E27 /* Camera_ScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833782E48D07A00737E27 /* Camera_ScannerTests.swift */; };
+		FAD833842E48D07A00737E27 /* Camera_ScannerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833832E48D07A00737E27 /* Camera_ScannerUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FAD833752E48D07A00737E27 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAD833562E48D07700737E27 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAD8335D2E48D07700737E27;
+			remoteInfo = "Camera Scanner";
+		};
+		FAD833802E48D07A00737E27 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAD833562E48D07700737E27 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAD8335D2E48D07700737E27;
+			remoteInfo = "Camera Scanner";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FAD8335E2E48D07700737E27 /* Camera Scanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Camera Scanner.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAD833612E48D07700737E27 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FAD833632E48D07700737E27 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FAD833652E48D07700737E27 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		FAD833682E48D07700737E27 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FAD8336A2E48D07A00737E27 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FAD8336D2E48D07A00737E27 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FAD8336F2E48D07A00737E27 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAD833742E48D07A00737E27 /* Camera ScannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Camera ScannerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAD833782E48D07A00737E27 /* Camera_ScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera_ScannerTests.swift; sourceTree = "<group>"; };
+		FAD8337A2E48D07A00737E27 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAD8337F2E48D07A00737E27 /* Camera ScannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Camera ScannerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAD833832E48D07A00737E27 /* Camera_ScannerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera_ScannerUITests.swift; sourceTree = "<group>"; };
+		FAD833852E48D07A00737E27 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FAD8335B2E48D07700737E27 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD833712E48D07A00737E27 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD8337C2E48D07A00737E27 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FAD833552E48D07700737E27 = {
+			isa = PBXGroup;
+			children = (
+				FAD833602E48D07700737E27 /* Camera Scanner */,
+				FAD833772E48D07A00737E27 /* Camera ScannerTests */,
+				FAD833822E48D07A00737E27 /* Camera ScannerUITests */,
+				FAD8335F2E48D07700737E27 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FAD8335F2E48D07700737E27 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAD8335E2E48D07700737E27 /* Camera Scanner.app */,
+				FAD833742E48D07A00737E27 /* Camera ScannerTests.xctest */,
+				FAD8337F2E48D07A00737E27 /* Camera ScannerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FAD833602E48D07700737E27 /* Camera Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				FAD833612E48D07700737E27 /* AppDelegate.swift */,
+				FAD833632E48D07700737E27 /* SceneDelegate.swift */,
+				FAD833652E48D07700737E27 /* ViewController.swift */,
+				FAD833672E48D07700737E27 /* Main.storyboard */,
+				FAD8336A2E48D07A00737E27 /* Assets.xcassets */,
+				FAD8336C2E48D07A00737E27 /* LaunchScreen.storyboard */,
+				FAD8336F2E48D07A00737E27 /* Info.plist */,
+			);
+			path = "Camera Scanner";
+			sourceTree = "<group>";
+		};
+		FAD833772E48D07A00737E27 /* Camera ScannerTests */ = {
+			isa = PBXGroup;
+			children = (
+				FAD833782E48D07A00737E27 /* Camera_ScannerTests.swift */,
+				FAD8337A2E48D07A00737E27 /* Info.plist */,
+			);
+			path = "Camera ScannerTests";
+			sourceTree = "<group>";
+		};
+		FAD833822E48D07A00737E27 /* Camera ScannerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FAD833832E48D07A00737E27 /* Camera_ScannerUITests.swift */,
+				FAD833852E48D07A00737E27 /* Info.plist */,
+			);
+			path = "Camera ScannerUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FAD8335D2E48D07700737E27 /* Camera Scanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAD833882E48D07A00737E27 /* Build configuration list for PBXNativeTarget "Camera Scanner" */;
+			buildPhases = (
+				FAD8335A2E48D07700737E27 /* Sources */,
+				FAD8335B2E48D07700737E27 /* Frameworks */,
+				FAD8335C2E48D07700737E27 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Camera Scanner";
+			productName = "Camera Scanner";
+			productReference = FAD8335E2E48D07700737E27 /* Camera Scanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAD833732E48D07A00737E27 /* Camera ScannerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAD8338B2E48D07A00737E27 /* Build configuration list for PBXNativeTarget "Camera ScannerTests" */;
+			buildPhases = (
+				FAD833702E48D07A00737E27 /* Sources */,
+				FAD833712E48D07A00737E27 /* Frameworks */,
+				FAD833722E48D07A00737E27 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAD833762E48D07A00737E27 /* PBXTargetDependency */,
+			);
+			name = "Camera ScannerTests";
+			productName = "Camera ScannerTests";
+			productReference = FAD833742E48D07A00737E27 /* Camera ScannerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FAD8337E2E48D07A00737E27 /* Camera ScannerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAD8338E2E48D07A00737E27 /* Build configuration list for PBXNativeTarget "Camera ScannerUITests" */;
+			buildPhases = (
+				FAD8337B2E48D07A00737E27 /* Sources */,
+				FAD8337C2E48D07A00737E27 /* Frameworks */,
+				FAD8337D2E48D07A00737E27 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAD833812E48D07A00737E27 /* PBXTargetDependency */,
+			);
+			name = "Camera ScannerUITests";
+			productName = "Camera ScannerUITests";
+			productReference = FAD8337F2E48D07A00737E27 /* Camera ScannerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FAD833562E48D07700737E27 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					FAD8335D2E48D07700737E27 = {
+						CreatedOnToolsVersion = 12.4;
+					};
+					FAD833732E48D07A00737E27 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = FAD8335D2E48D07700737E27;
+					};
+					FAD8337E2E48D07A00737E27 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = FAD8335D2E48D07700737E27;
+					};
+				};
+			};
+			buildConfigurationList = FAD833592E48D07700737E27 /* Build configuration list for PBXProject "Camera Scanner" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAD833552E48D07700737E27;
+			productRefGroup = FAD8335F2E48D07700737E27 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FAD8335D2E48D07700737E27 /* Camera Scanner */,
+				FAD833732E48D07A00737E27 /* Camera ScannerTests */,
+				FAD8337E2E48D07A00737E27 /* Camera ScannerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FAD8335C2E48D07700737E27 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAD8336E2E48D07A00737E27 /* LaunchScreen.storyboard in Resources */,
+				FAD8336B2E48D07A00737E27 /* Assets.xcassets in Resources */,
+				FAD833692E48D07700737E27 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD833722E48D07A00737E27 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD8337D2E48D07A00737E27 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FAD8335A2E48D07700737E27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAD833662E48D07700737E27 /* ViewController.swift in Sources */,
+				FAD833622E48D07700737E27 /* AppDelegate.swift in Sources */,
+				FAD833642E48D07700737E27 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD833702E48D07A00737E27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAD833792E48D07A00737E27 /* Camera_ScannerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAD8337B2E48D07A00737E27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAD833842E48D07A00737E27 /* Camera_ScannerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAD833762E48D07A00737E27 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAD8335D2E48D07700737E27 /* Camera Scanner */;
+			targetProxy = FAD833752E48D07A00737E27 /* PBXContainerItemProxy */;
+		};
+		FAD833812E48D07A00737E27 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAD8335D2E48D07700737E27 /* Camera Scanner */;
+			targetProxy = FAD833802E48D07A00737E27 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		FAD833672E48D07700737E27 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAD833682E48D07700737E27 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		FAD8336C2E48D07A00737E27 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAD8336D2E48D07A00737E27 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FAD833862E48D07A00737E27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FAD833872E48D07A00737E27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FAD833892E48D07A00737E27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Camera Scanner/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mirzausama.Camera-Scanner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FAD8338A2E48D07A00737E27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Camera Scanner/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mirzausama.Camera-Scanner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FAD8338C2E48D07A00737E27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Camera ScannerTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mirzausama.Camera-ScannerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Camera Scanner.app/Camera Scanner";
+			};
+			name = Debug;
+		};
+		FAD8338D2E48D07A00737E27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Camera ScannerTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mirzausama.Camera-ScannerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Camera Scanner.app/Camera Scanner";
+			};
+			name = Release;
+		};
+		FAD8338F2E48D07A00737E27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Camera ScannerUITests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mirzausama.Camera-ScannerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Camera Scanner";
+			};
+			name = Debug;
+		};
+		FAD833902E48D07A00737E27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Camera ScannerUITests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Mirzausama.Camera-ScannerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Camera Scanner";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FAD833592E48D07700737E27 /* Build configuration list for PBXProject "Camera Scanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAD833862E48D07A00737E27 /* Debug */,
+				FAD833872E48D07A00737E27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAD833882E48D07A00737E27 /* Build configuration list for PBXNativeTarget "Camera Scanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAD833892E48D07A00737E27 /* Debug */,
+				FAD8338A2E48D07A00737E27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAD8338B2E48D07A00737E27 /* Build configuration list for PBXNativeTarget "Camera ScannerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAD8338C2E48D07A00737E27 /* Debug */,
+				FAD8338D2E48D07A00737E27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAD8338E2E48D07A00737E27 /* Build configuration list for PBXNativeTarget "Camera ScannerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAD8338F2E48D07A00737E27 /* Debug */,
+				FAD833902E48D07A00737E27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FAD833562E48D07700737E27 /* Project object */;
+}
