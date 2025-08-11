@@ -15,6 +15,11 @@
 		FAD8336E2E48D07A00737E27 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAD8336C2E48D07A00737E27 /* LaunchScreen.storyboard */; };
 		FAD833792E48D07A00737E27 /* Camera_ScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833782E48D07A00737E27 /* Camera_ScannerTests.swift */; };
 		FAD833842E48D07A00737E27 /* Camera_ScannerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833832E48D07A00737E27 /* Camera_ScannerUITests.swift */; };
+		FAD833952E48FC3000737E27 /* QRCodeScannerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833942E48FC3000737E27 /* QRCodeScannerViewController.swift */; };
+		FAD8339A2E48FC9900737E27 /* DocumentScannerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833992E48FC9900737E27 /* DocumentScannerViewController.swift */; };
+		FAD8339F2E48FD4200737E27 /* CollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD8339E2E48FD4200737E27 /* CollectionViewCell.swift */; };
+		FAD833A42E48FD7800737E27 /* IdCardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833A32E48FD7800737E27 /* IdCardViewController.swift */; };
+		FAD833A92E48FDB300737E27 /* ImagepreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD833A82E48FDB300737E27 /* ImagepreviewViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +54,11 @@
 		FAD8337F2E48D07A00737E27 /* Camera ScannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Camera ScannerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FAD833832E48D07A00737E27 /* Camera_ScannerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera_ScannerUITests.swift; sourceTree = "<group>"; };
 		FAD833852E48D07A00737E27 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAD833942E48FC3000737E27 /* QRCodeScannerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeScannerViewController.swift; sourceTree = "<group>"; };
+		FAD833992E48FC9900737E27 /* DocumentScannerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScannerViewController.swift; sourceTree = "<group>"; };
+		FAD8339E2E48FD4200737E27 /* CollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewCell.swift; sourceTree = "<group>"; };
+		FAD833A32E48FD7800737E27 /* IdCardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdCardViewController.swift; sourceTree = "<group>"; };
+		FAD833A82E48FDB300737E27 /* ImagepreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagepreviewViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,6 +116,11 @@
 				FAD8336A2E48D07A00737E27 /* Assets.xcassets */,
 				FAD8336C2E48D07A00737E27 /* LaunchScreen.storyboard */,
 				FAD8336F2E48D07A00737E27 /* Info.plist */,
+				FAD833942E48FC3000737E27 /* QRCodeScannerViewController.swift */,
+				FAD833992E48FC9900737E27 /* DocumentScannerViewController.swift */,
+				FAD8339E2E48FD4200737E27 /* CollectionViewCell.swift */,
+				FAD833A32E48FD7800737E27 /* IdCardViewController.swift */,
+				FAD833A82E48FDB300737E27 /* ImagepreviewViewController.swift */,
 			);
 			path = "Camera Scanner";
 			sourceTree = "<group>";
@@ -259,7 +274,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				FAD833662E48D07700737E27 /* ViewController.swift in Sources */,
+				FAD833A42E48FD7800737E27 /* IdCardViewController.swift in Sources */,
+				FAD833952E48FC3000737E27 /* QRCodeScannerViewController.swift in Sources */,
+				FAD8339F2E48FD4200737E27 /* CollectionViewCell.swift in Sources */,
+				FAD8339A2E48FC9900737E27 /* DocumentScannerViewController.swift in Sources */,
 				FAD833622E48D07700737E27 /* AppDelegate.swift in Sources */,
+				FAD833A92E48FDB300737E27 /* ImagepreviewViewController.swift in Sources */,
 				FAD833642E48D07700737E27 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

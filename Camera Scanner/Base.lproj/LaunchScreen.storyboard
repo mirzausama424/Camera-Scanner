@@ -1,8 +1,10 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
@@ -11,15 +13,65 @@
             <objects>
                 <viewController id="01J-lp-oVM" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dWp-2m-jiY">
+                                <rect key="frame" x="0.0" y="44" width="414" height="818"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="camera" translatesAutoresizingMaskIntoConstraints="NO" id="YRD-93-GRv">
+                                        <rect key="frame" x="67" y="150" width="281" height="163"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="281" id="Oa7-hz-ugC"/>
+                                            <constraint firstAttribute="height" constant="163" id="qA7-uW-BxM"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Camera Scanner" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oLc-Bt-U0I">
+                                        <rect key="frame" x="67" y="354" width="281" height="38.5"/>
+                                        <fontDescription key="fontDescription" type="italicSystem" pointSize="32"/>
+                                        <color key="textColor" red="0.27450980390000002" green="0.50980392159999999" blue="0.70588235290000001" alpha="0.84705882349999995" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Scan Smater" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sfA-LX-0x1">
+                                        <rect key="frame" x="67" y="427" width="281" height="33"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="27"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.91764705879999997" green="0.96470588239999999" blue="1" alpha="0.84705882349999995" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstItem="YRD-93-GRv" firstAttribute="leading" secondItem="dWp-2m-jiY" secondAttribute="leading" constant="67" id="4LL-1O-sVQ"/>
+                                    <constraint firstAttribute="trailing" secondItem="oLc-Bt-U0I" secondAttribute="trailing" constant="66" id="8Os-Zb-yDM"/>
+                                    <constraint firstItem="oLc-Bt-U0I" firstAttribute="leading" secondItem="dWp-2m-jiY" secondAttribute="leading" constant="67" id="E97-2k-xnH"/>
+                                    <constraint firstItem="sfA-LX-0x1" firstAttribute="top" secondItem="oLc-Bt-U0I" secondAttribute="bottom" constant="34.5" id="HmA-5j-OsR"/>
+                                    <constraint firstAttribute="trailing" secondItem="YRD-93-GRv" secondAttribute="trailing" constant="66" id="TZh-yI-BMN"/>
+                                    <constraint firstItem="oLc-Bt-U0I" firstAttribute="top" secondItem="YRD-93-GRv" secondAttribute="bottom" constant="41" id="UlE-GH-m2l"/>
+                                    <constraint firstAttribute="trailing" secondItem="sfA-LX-0x1" secondAttribute="trailing" constant="66" id="usw-uY-gOG"/>
+                                    <constraint firstItem="YRD-93-GRv" firstAttribute="top" secondItem="dWp-2m-jiY" secondAttribute="top" constant="150" id="wms-9a-70e"/>
+                                    <constraint firstItem="sfA-LX-0x1" firstAttribute="leading" secondItem="dWp-2m-jiY" secondAttribute="leading" constant="67" id="xI5-1r-bhc"/>
+                                </constraints>
+                            </view>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="dWp-2m-jiY" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="cTX-s4-zzL"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="dWp-2m-jiY" secondAttribute="trailing" id="cfL-fb-E7j"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="dWp-2m-jiY" secondAttribute="bottom" id="hYz-fe-Npd"/>
+                            <constraint firstItem="dWp-2m-jiY" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="lcu-9O-sxi"/>
+                        </constraints>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="53" y="375"/>
+            <point key="canvasLocation" x="52.173913043478265" y="375"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="camera" width="512" height="512"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
